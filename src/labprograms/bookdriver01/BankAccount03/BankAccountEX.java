@@ -7,5 +7,8 @@ class BankAccount{
 }
 
 public class BankAccountEX {
+    static void main() {
+
+    }
 
 }
